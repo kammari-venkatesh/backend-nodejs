@@ -1,8 +1,7 @@
 
+const UserModel = require("../model/UserModel");
 
-const UserModel = require("./model/UserModel")
-
-const {createFactory,getAllFactory,getByIdFactory,deleteFactory} = require('./utility/crudFactory')                                                     
+const {createFactory,getAllFactory,getByIdFactory,deleteFactory} = require('../utility/crudFactory')                                                     
 const getusersData = getAllFactory(UserModel) 
 const CreateUserHandler = createFactory(UserModel)
 const getuserById = getByIdFactory(UserModel)
